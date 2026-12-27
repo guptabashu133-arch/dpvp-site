@@ -4,8 +4,6 @@ window.DP = {
   ip: 'play.dreamsmp.fun',
   store: 'https://store.dreamsmp.fun',
   invite: '43wqmeeeHF',
-  launch: Date.UTC(2026, 11, 31, 18, 30), // 1 January 2027 in India
-  launchText: '1 January 2027',
   tiers: {
     name: ['', 'LT6', 'MT6', 'HT6', 'LT5', 'MT5', 'HT5', 'LT4', 'MT4', 'HT4', 'LT3', 'MT3', 'HT3', 'LT2', 'MT2', 'HT2', 'LT1', 'MT1', 'HT1'],
     rating: [0, 0, 1350, 1450, 1525, 1600, 1675, 1750, 1825, 1900, 1975, 2050, 2125, 2200, 2300, 2400, 2500, 2625, 2750],
